@@ -10,7 +10,7 @@ Reported by Wuerfel_21
 
 ## Compatibility
 
-Works, but only on the root port and only the first GC port. Mode switch must be set to "PC". Also, does not perform any calibration on the analog inputs.
+Works, but only on the root port (connect black plug) and only the first GC port. Mode switch must be set to "PC". Also, does not perform any calibration on the analog inputs.
 
 ## Generic PADMAP
 
