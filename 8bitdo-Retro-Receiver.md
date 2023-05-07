@@ -2,7 +2,7 @@
 
 ## Info
 
-Bluetooth receiver for SNES consoles. Also has a USB port that exposes full controller data over XInput. 
+Bluetooth receiver for SNES consoles. Also has a USB port that exposes full controller data (including analog etc) over XInput. 
 
 Widely available online. (Including variants with other primary connectors, but only the SNES version was tested)
 
