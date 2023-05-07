@@ -8,6 +8,8 @@ VID/PID: 1C59/0026
 
 Warning: D-Pad quality causes acute sadness
 
+Reported by Wuerfel_21
+
 ## Compatibility
 
 **Works with usbnew!**
