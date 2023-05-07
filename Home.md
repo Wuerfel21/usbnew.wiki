@@ -1,5 +1,9 @@
 Welcome to the usbnew wiki!
 
+## other pages
+
+ - [[PADMAP.TXT Format and the reference gamepad]]
+
 
 ## USB Gamepad compatibility list
 
