@@ -4,6 +4,8 @@
 
 Widely available online. Note that for maximum confusion, there also exists a wireless "SN30 Pro", which was not tested and might behave differently.
 
+Reported by Wuerfel_21
+
 ## Compatibilty
 
 **DOES NOT WORK !!!**
