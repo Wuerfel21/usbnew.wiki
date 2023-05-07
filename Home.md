@@ -9,6 +9,7 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[RetroBit SEGA USB Controllers]]
  - [[PowerA Wired Switch Controller]]
  - [[Neo Geo Mini Official Control Pad]]
+ - [[RetroGames THEGAMEPAD]]
 
 ### Does not work
  - [[8bitdo SN30 Pro USB]]
