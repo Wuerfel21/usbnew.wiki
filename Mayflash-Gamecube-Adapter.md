@@ -1,0 +1,17 @@
+![image](https://user-images.githubusercontent.com/6944842/236705141-11c14e15-e438-4b89-8187-683a4db2eec7.png)
+
+## Info
+
+4-port Gamecube to USB adapter
+
+VID/PID: 0079/1843
+
+Reported by Wuerfel_21
+
+## Compatibility
+
+Works, but only on the root port and only the first GC port.
+
+## Generic PADMAP
+
+TODO: Not sure how to map this one.
