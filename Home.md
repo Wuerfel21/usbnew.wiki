@@ -20,6 +20,7 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
 
 ### Partially works
  - [[Mayflash Gamecube Adapter]]
+ - [[Speedlink Strike FX]]
 
 ### Works great (but out of production)
  - [[Speedlink Strike²]]
