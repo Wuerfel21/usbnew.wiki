@@ -10,6 +10,9 @@ VID/PID: 20D6/A713
 
 Has grip buttons that can be mapped to a face button, but not read directly.
 
+
+Reported by Wuerfel_21
+
 ## Compatibility
 
 **Works with usbnew!**
