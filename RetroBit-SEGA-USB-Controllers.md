@@ -2,7 +2,9 @@
 
 ## Info
 
-Exists in many different variants with different designs and more/less buttons. Widely available online.
+Exists in many different variants with different designs and more/less buttons. In particular the genesis/megadrive ones exist in a variation with and without full shoulder buttons. The version that does is labeled as "8-button" and has an additional round "MODE" button in the center.
+
+Widely available online.
 
 VID/PID: 0F0D/00C1
 
