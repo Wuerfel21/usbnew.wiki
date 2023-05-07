@@ -17,4 +17,5 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[Vakoss GP-3925BK]]
 
 ### Works great (but out of production)
+ - [[Speedlink Strike²]]
  - [[Trust GXT11]]
