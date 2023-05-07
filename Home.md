@@ -12,7 +12,7 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[RetroGames THEGAMEPAD]]
  - [[Logitech Extreme 3D Pro Joystick]]
 
-### Does not work
+### Does NOT work
  - [[8bitdo SN30 Pro USB]]
  - [[Vakoss GP-3925BK]]
 
