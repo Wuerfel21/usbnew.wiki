@@ -12,6 +12,8 @@ Reported by Wuerfel_21
 
 **Works with usbnew!**
 
+Enable Analog mode for proper operation.
+
 ## Generic PADMAP
 ```
  * 08100003 1 2 3 4 7 8 5 6 9 10 # Trust GXT11
