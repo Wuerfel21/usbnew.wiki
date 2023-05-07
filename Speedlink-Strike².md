@@ -12,6 +12,8 @@ Reported by Wuerfel_21
 
 **Works with usbnew!**
 
+Enable Analog mode for proper operation.
+
 ## Generic PADMAP
 
 Not neccessary, matches default layout. (Infact, being labeled with HID button numbers makes it an excellent visual aid for it)
