@@ -18,6 +18,9 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[8bitdo SN30 Pro USB]]
  - [[Vakoss GP-3925BK]]
 
+### Partially works
+ - [[Mayflash Gamecube Adapter]]
+
 ### Works great (but out of production)
  - [[Speedlink Strike²]]
  - [[Trust GXT11]]
