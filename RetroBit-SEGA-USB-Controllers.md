@@ -8,6 +8,8 @@ Widely available online.
 
 VID/PID: 0F0D/00C1
 
+Reported by Wuerfel_21
+
 ### Firmware oddities
 
 Start+X will turn into a Mode/Select press and can never be read normally, even on versions that have a physical button.
