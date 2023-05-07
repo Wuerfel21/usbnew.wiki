@@ -7,6 +7,8 @@ Made by SNK. Widely available online. Does not have any shoulder buttons...
 
 VID/PID: 0E6F/1112
 
+Reported by Wuerfel_21
+
 ## Compatibility
 
 **Works with usbnew!**
