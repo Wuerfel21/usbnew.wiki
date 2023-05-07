@@ -40,9 +40,19 @@ This is the layout of the average USB controller. Generic (appid `*`) PADMAP rul
 
 ### On positional mapping
 
-One's first instinct might be to map the "A" button on the controller to "A" button in your software. For various reasons, this is a bad idea and thus generic PADMAP and the reference gamepad concept use _location_ instead of button labels.
+One's first instinct might be to map the "A" button on the controller to "A" button in your software. For various reasons, this is a bad idea and thus generic PADMAP and the reference gamepad concept use _location_ instead of button labels to discourage poor mappings.
 
-The most comfortable _pair of buttons_ to reach on a diamond-layout gamepad is West/South. (i.e. 3/4). Unlike South/East and West/North, the buttons are colinear with your finger's natural positon. The same could be said about North/East, but on most designs with analog sticks, this is less comfortable.
+The most comfortable _pair of buttons_ to reach on a diamond-layout gamepad is West/South. (i.e. 3/4). Unlike South/East and West/North, the buttons are colinear with your finger's natural positon. The same could be said about North/East, but on most designs with analog sticks, this is generally a less comfortable resting place.
+
+![image](https://user-images.githubusercontent.com/6944842/236708450-5a3ade0d-5be4-4ae5-808e-cd27eba7fdfa.png)
+![image](https://user-images.githubusercontent.com/6944842/236708456-45f030b7-ded0-4d1a-9528-8c884a45d3eb.png)
+
+So by using positional mapping, the correct "feel" of the controls is maintained at the cost of minor confusion at button prompts (which with emulated games, will come up, anyways)
+
+(Note that the non-colinear pairs of course have their place, too. South/East are almost universally used as menu confirm/cancel _because_ they require more deliberate action)
+
+
+
 
 ## Detailed PADMAP specification
 
