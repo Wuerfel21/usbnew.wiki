@@ -16,5 +16,5 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[8bitdo SN30 Pro USB]]
  - [[Vakoss GP-3925BK]]
 
-## Works great (but out of production)
+### Works great (but out of production)
  - [[Trust GXT11]]
