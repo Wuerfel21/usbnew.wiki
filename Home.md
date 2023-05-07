@@ -7,6 +7,7 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
 
 ### Works great
  - [[RetroBit SEGA USB Controllers]]
+ - [[PowerA Wired Switch Controller]]
  - [[Neo Geo Mini Official Control Pad]]
 
 ### Does not work
