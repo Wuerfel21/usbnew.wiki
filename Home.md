@@ -1,1 +1,12 @@
 Welcome to the usbnew wiki!
+
+
+## USB Gamepad compatibility list
+
+Due to a great lack of standardization and weird firmware hangups, whether or not any given USB input device gets correctly picked up by a minimal from-scratch USB stack is effectively a coin toss. This list is to document this nonsense and also acts as a buying guide of sorts.
+
+### Works great
+ - [[Neo Geo Mini Official Control Pad]]
+
+### Does not work
+ - [[8bitdo SN30 Pro USB]]
