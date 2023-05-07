@@ -36,7 +36,7 @@ It has the following 10 buttons, in this order:
  9. A "Select" button
  10. A "Start" button
 
-This is the layout of the average USB controller. Generic (appid `*`) PADMAP rules should translate from the controller's button numbers to this standard layout.
+This is the layout of the average USB controller. Many conform to it exactly. Generic (appid `*`) PADMAP rules should translate from a divergent controller's button numbers to this standard layout.
 
 ### On positional mapping
 
