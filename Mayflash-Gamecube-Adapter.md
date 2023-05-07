@@ -10,7 +10,7 @@ Reported by Wuerfel_21
 
 ## Compatibility
 
-Works, but only on the root port and only the first GC port.
+Works, but only on the root port and only the first GC port. Also, does not perform any calibration on the analog inputs.
 
 ## Generic PADMAP
 
