@@ -6,7 +6,7 @@ Widely available online.
 
 VID/PID: 1C59/0026
 
-Warning: D-Pad quality causes acute sadness
+Warning: D-Pad quality causes acute sadness. [Or maybe not.](https://youtu.be/JhXpsLt4n8E)
 
 Reported by Wuerfel_21
 
