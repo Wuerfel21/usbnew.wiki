@@ -10,7 +10,11 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[PowerA Wired Switch Controller]]
  - [[Neo Geo Mini Official Control Pad]]
  - [[RetroGames THEGAMEPAD]]
+ - [[Logitech Extreme 3D Pro Joystick]]
 
 ### Does not work
  - [[8bitdo SN30 Pro USB]]
  - [[Vakoss GP-3925BK]]
+
+## Works great (but out of production)
+ - [[Trust GXT11]]
