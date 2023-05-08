@@ -78,6 +78,7 @@ Technically valid rules:
 coolfuture asdf lmao # Extended format data for "coolfuture", should not be parsed
  * 12345678 # Empty rule
  * 87654321 1 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 # Over-long rule
+   # comment can start after leading whitespace!
 ```
 Invalid rules:
 ```
