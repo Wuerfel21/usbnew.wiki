@@ -17,6 +17,7 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[Sony DUALSHOCK 3]]
  - [[8bitdo Retro Receiver]]
  - [[Logitech Extreme 3D Pro Joystick]]
+ - [["ARC Controller" Arcade USB Encoder]]
 
 ### Does NOT work
  - [[8bitdo SN30 Pro USB]]
