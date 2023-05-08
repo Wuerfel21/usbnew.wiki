@@ -19,6 +19,7 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[Logitech Extreme 3D Pro Joystick]]
  - [["ARC Controller" Arcade USB Encoder]]
  - [[Generic SNES clone controller]]
+ - [[RetroFun! DB9 Adapter]]
 
 ### Does NOT work
  - [[8bitdo SN30 Pro USB]]
