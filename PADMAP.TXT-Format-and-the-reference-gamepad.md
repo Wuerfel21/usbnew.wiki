@@ -59,7 +59,7 @@ So by using positional mapping, the correct "feel" of the controls is maintained
 If you want to implement PADMAP parsing from scratch, this is the full specification:
 
 - Data is stored in a file called `PADMAP.TXT` in the SD root directory
-- Each line (terminated by CR/CR+LF/EOF) is one "rule"
+- Each line (terminated by CR or LF or EOF) is one "rule"
 - Each line may have any amount of leading and trailing whitespace (space or tab)
 - Empty lines are to be ignored.
 - A line starting with a # is a comment.
