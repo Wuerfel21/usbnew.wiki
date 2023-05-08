@@ -7,7 +7,7 @@ When implemented in an application, gamepad button maps can be defined using a P
 ```
 `app ID` is the name of the application the rule should apply to or `*` to apply as a default in all applications.
 `device ID` is the VID and PID of the device, as a single block of 8 uppercase hex digits.
-The buttons are decimal numbers indicating which _device buttons_ are mapped to the virtual buttons in order. The particular meaning of the buttons is up to the application, but the first 10 buttons roughly correspond to the _reference gamepad_ (see below).
+The buttons are decimal numbers indicating which _device buttons_ are mapped to the _virtual buttons_ in order. The particular meaning of the buttons is up to the application, but the first 10 buttons roughly correspond to the _reference gamepad_ (see below).
 
 Example of rules:
 ```
@@ -40,7 +40,7 @@ This is the layout of the average USB controller. Many conform to it exactly. Ge
 
 ### On positional mapping
 
-One's first instinct might be to map the "A" button on the controller to "A" button in your software. For various reasons, this is a bad idea and thus generic PADMAP and the reference gamepad concept use _location_ instead of button labels to discourage poor mappings.
+One's first instinct might be to map the "A" button on the controller to the virtual "A" button in your software. For various reasons, this is a bad idea and thus generic PADMAP and the reference gamepad concept use _location_ instead of button labels to discourage poor mappings.
 
 The most comfortable _pair of buttons_ to reach on a diamond-layout gamepad is West/South. (i.e. 3/4). Unlike South/East and West/North, the buttons are colinear with your finger's natural positon. The same could be said about North/East, but, especially on most designs with analog sticks, this is generally a slightly less comfortable resting place.
 
