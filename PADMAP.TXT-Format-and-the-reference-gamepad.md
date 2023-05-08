@@ -11,7 +11,7 @@ The buttons are decimal numbers indicating which _device buttons_ are mapped to 
 
 Example of rules:
 ```
-# Application  PID+VID   N  E  S  W L1 R1 L2 R2 Sl St
+# Application  VID+PID   N  E  S  W L1 R1 L2 R2 Sl St
 
       *       0E6F1112   4  1  2  3  0  0  0  0  9 10 # NeoGeo mini
       *       1C590026   1  2  3  4  5  6  0  0  7  8 # THE GAMEPAD
