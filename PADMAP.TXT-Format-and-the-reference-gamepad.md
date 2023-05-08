@@ -40,7 +40,7 @@ This is the layout of the average USB controller. Many conform to it exactly. Ge
 
 ### On positional mapping
 
-One's first instinct might be to map the "A" button on the controller to the virtual "A" button in your software. For various reasons, this is a bad idea and thus generic PADMAP and the reference gamepad concept use _location_ instead of button labels to discourage poor mappings.
+One's first instinct might be to map the "A" button on the controller to the virtual "A" button in your software. For various reasons, this is a bad idea and thus generic PADMAP and the reference gamepad concept use _location_ instead of button labels to encourage better mappings.
 
 The most comfortable _pair of buttons_ to reach on a diamond-layout gamepad is West/South. (i.e. 3/4). Unlike South/East and West/North, the buttons are colinear with your finger's natural positon. The same could be said about North/East, but, especially on most designs with analog sticks, this is generally a slightly less comfortable resting place.
 
