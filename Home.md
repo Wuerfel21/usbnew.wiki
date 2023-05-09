@@ -33,3 +33,4 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
 ### Works great (but out of production)
  - [[Speedlink Strike²]]
  - [[Trust GXT11]]
+ - [[Logitech Precision G UG15]]
