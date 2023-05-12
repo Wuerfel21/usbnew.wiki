@@ -30,7 +30,8 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[Mayflash MF 105 SNES Adapter]]
  - [[Speedlink Strike FX]]
 
-### Works great (but out of production)
+### Works great (but long out of production)
  - [[Speedlink Strike²]]
  - [[Trust GXT11]]
  - [[Logitech Precision G UG15]]
+ - [[Logitech MOMO Racing Force Feedback Wheel]]
