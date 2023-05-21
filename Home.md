@@ -6,6 +6,8 @@ usbnew requires the use of a USB Hub to use more than one device. It seems that 
 
 Hubs with more than 4 ports are sometimes internally constructed by daisy-chaining multiple 4-port hub chips. All Hubs with more than 7 ports are constructed as such and a lot of 7-ports are, too. These hubs are suboptimal for use with usbnew since only the exposed ports of the first hub (usually the first three) will function.
 
+Also, if your Hub has a separate power supply, you probably want to plug it in to avoid issues.
+
 ## Other Pages
 
  - [[PADMAP.TXT Format and the reference gamepad]]
