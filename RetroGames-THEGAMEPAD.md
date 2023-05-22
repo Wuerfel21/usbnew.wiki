@@ -8,6 +8,8 @@ VID/PID: 1C59/0026
 
 Warning: D-Pad quality causes acute sadness. [Or maybe not.](https://youtu.be/JhXpsLt4n8E) Having faith in yourself is more important than having functioning diagonals.
 
+More severe warning: Sometimes registers ghost buttons on power-up.
+
 Reported by Wuerfel_21
 
 ## Compatibility
