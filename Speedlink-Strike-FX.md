@@ -10,7 +10,7 @@ Reported by: Wuerfel_21
 
 ## Compatibility
 
-Works with usbnew, but sometimes has trouble connecting and also might trigger bus overcurrent.
+Works with usbnew, but sometimes has trouble connecting and also might trigger bus overcurrent. Might also not like some hubs.
 
 ## Generic PADMAP
 
