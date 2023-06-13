@@ -63,7 +63,7 @@ If you want to implement PADMAP parsing from scratch, this is the full specifica
 - Each line may have any amount of leading and trailing whitespace (space or tab)
 - Empty lines are to be ignored.
 - A line starting with a # is a comment.
-- The first word (=contiguous run of ASCII 21..126) determines which application it applies to. "\*" indicates a generic rule ("\*abcd" does not!)
+- The first word determines which application it applies to. "\*" indicates a generic rule ("\*abcd" does not!)
 - Irrelevant app-specific rules should be treated as comments (not parsed) to allow special extended syntax
 - The next word should be 8 hex digits (uppercase only) containing the device ID (VID/PID)
 - Following from that is a series of decimal numbers defining which HID button (1 based) to map to each virtual button. Zero means to not map the button. A # can also start a comment at this point.
