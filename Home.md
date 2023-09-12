@@ -28,10 +28,10 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [["ARC Controller" Arcade USB Encoder]]
  - [[Generic SNES clone controller]]
  - [[RetroFun! DB9 Adapter]]
+ - [[Vakoss GP-3925BK]]
 
 ### Does NOT work
  - [[8bitdo SN30 Pro USB]]
- - [[Vakoss GP-3925BK]]
 
 ### Partially works
  - [[Mayflash Gamecube Adapter]]
