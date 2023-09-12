@@ -8,4 +8,9 @@ Reported by pik33
 
 ## Compatibility
 
-**Does NOT work with usbnew!** (For longer than 2 seconds at a time, anyways)
+Works with usbnew after recent update.
+
+## Generic PADMAP
+```
+*   0079181C   5 2 1 4 7 8 9 10 11 12
+```
