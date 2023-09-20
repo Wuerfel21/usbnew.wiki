@@ -8,7 +8,7 @@ VID/PID: 046D/C215
 
 ## Compatibility
 
-**Works with usbnew!** (The throttle control is not avaiable)
+**Works with usbnew!** (The throttle control is now avaiable as of v1.1.0)
 
 ## Generic PADMAP
 
