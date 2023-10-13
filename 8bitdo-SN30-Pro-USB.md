@@ -2,12 +2,18 @@
 
 ## Info
 
+VID/PID: 045E/028E (in XInput mode - identical to Microsoft XBox controller!)
+
 Widely available online. Note that for maximum confusion, there also exists a wireless "SN30 Pro", which was not tested and might behave differently.
 
 Reported by Wuerfel_21
 
 ## Compatibilty
 
-**DOES NOT WORK !!!**
+Mostly works as of usbnew v1.1.1 (tested with V1.2 firmware installed)
 
-Seems to perform some sort of strange autodetect sequence, doesn't work regardless. Different firmware versions and holding down buttons on boot change behaviour slightly, but still nothing works.
+If the controller enters a reset loop, hold down X to fix it. This appears to happen when not using a USB Hub.
+
+## Generic PADMAP
+
+Not needed, XInput device.
