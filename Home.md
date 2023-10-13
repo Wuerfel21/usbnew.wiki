@@ -31,12 +31,13 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[Vakoss GP-3925BK]]
 
 ### Does NOT work
- - [[8bitdo SN30 Pro USB]]
+ Currently vacant.
 
 ### Partially works
  - [[Mayflash Gamecube Adapter]]
  - [[Mayflash MF 105 SNES Adapter]]
  - [[Speedlink Strike FX]]
+ - [[8bitdo SN30 Pro USB]]
 
 ### Works great (but long out of production)
  - [[Speedlink Strike²]]
