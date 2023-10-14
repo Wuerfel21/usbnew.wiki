@@ -12,8 +12,7 @@ Reported by Wuerfel_21
 
 Mostly works as of usbnew v1.1.1 (tested with V1.2 firmware installed)
 
-If the controller enters a reset loop, hold down X to fix it. This appears to happen when not using a USB Hub.
-
+If the controller enters a reset loop, hold down X to fix it. This should no longer happen as of usbnew v1.1.2.
 ## Generic PADMAP
 
 Not needed, XInput device.
