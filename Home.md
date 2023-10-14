@@ -25,6 +25,7 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[Sony DUALSHOCK 3]]
  - [[8bitdo Retro Receiver]]
  - [[Logitech Extreme 3D Pro Joystick]]
+ - [[Logitech F710]]
  - [["ARC Controller" Arcade USB Encoder]]
  - [[Generic SNES clone controller]]
  - [[RetroFun! DB9 Adapter]]
