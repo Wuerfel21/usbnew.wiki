@@ -13,7 +13,7 @@ Reported by Wuerfel_21
 ### Firmware oddities
 
 Start+X will turn into a Mode/Select press and can never be read normally, even on versions that have a physical button.
-SimilarlyStart+A will turn into a HID button 13 (Home?) press.
+Similarly, Start+A will turn into a HID button 13 (Home?) press.
 
 ## Compatibility
 
