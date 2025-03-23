@@ -30,6 +30,8 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[Generic SNES clone controller]]
  - [[RetroFun! DB9 Adapter]]
  - [[Vakoss GP-3925BK]]
+ - [[8bitdo SN30 Pro USB]]
+ - [[8bitdo Ultimate 2C Wired]]
 
 ### Does NOT work
  Currently vacant.
@@ -38,7 +40,6 @@ Due to a great lack of standardization and weird firmware hangups, whether or no
  - [[Mayflash Gamecube Adapter]]
  - [[Mayflash MF 105 SNES Adapter]]
  - [[Speedlink Strike FX]]
- - [[8bitdo SN30 Pro USB]]
 
 ### Works great (but long out of production)
  - [[Speedlink Strike²]]
