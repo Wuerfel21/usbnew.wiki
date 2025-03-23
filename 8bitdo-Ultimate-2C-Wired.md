@@ -13,8 +13,9 @@ Reported by Wuerfel_21
 ## Mode switch
 
 This controller can switch between an XInput and HID mode by holding a button while powering on (X or B, respectively).
-HID mode allows reading the L4/R4 buttons as dedicated inputs, but does not allow reading the analog triggers.
+HID mode allows reading the remappable L4/R4 buttons as dedicated inputs (when not remapped to another button), but does not allow reading the analog triggers (LT/RT are treated as digital).
 Mode is remembered across power cycles, factory default (I think?) is XInput.
+L4/R4 remapping appears to be independent for X and B modes.
 
 ## Compatibilty
 
